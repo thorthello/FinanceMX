@@ -39,7 +39,7 @@ Create (or confirm) these folders in the user's private workspace — **outside 
 - `documents_clean/` *(temporary holding folder for redacted copies — optional)*
 
 Copy the starter templates from `templates/`:
-- `templates/INDICE.example.md` → `documents/INDEX.md`
+- `templates/INDEX.example.md` → `documents/INDEX.md`
 - `templates/recurring-expenses.example.md` → `recurring-expenses.md`
 - `templates/personal_state.example.md` → `personal_state.md`
 - `templates/sensitive_terms.example.txt` → `.secrets/sensitive_terms.txt` *(only if using the local redaction script)*

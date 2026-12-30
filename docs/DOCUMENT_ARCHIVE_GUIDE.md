@@ -35,7 +35,7 @@ Examples:
 
 ## Maintaining `INDEX.md`
 
-Every time a document is added, add one row to `documents/INDEX.md` (see starter template in [`templates/INDICE.example.md`](../templates/INDICE.example.md)):
+Every time a document is added, add one row to `documents/INDEX.md` (see starter template in [`templates/INDEX.example.md`](../templates/INDEX.example.md)):
 - **Date**
 - **Category**
 - **Filename**

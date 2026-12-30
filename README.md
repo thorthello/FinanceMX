@@ -38,7 +38,7 @@ Every function below is designed to stay clear, verifiable, and grounded in your
 
 - 📊 **4-Block Percentage Budget Analysis** — Breaks your income down into 4 simple percentages (*Essentials*, *Discretionary*, *Savings & Investments*, and *Remaining Buffer / Goals*) so your budget stays useful even when your income changes. Whenever you want the full breakdown, just ask your agent and you immediately get **all the real numbers** behind every percentage.
 - 🧾 **Document Intake & Smart Archiving** — Organizes payslips, tax notices, contracts, bills, and receipts into clean folders with a searchable `INDEX.md` (date, category, summary, keywords, and due dates).
-- 🔒 **Local-First Document Redaction (GDPR-Ready)** — Removes sensitive personal data (IDs, SSN/CPR/tax codes, IBANs, card numbers, phone numbers, emails, and custom terms) *before* files enter your archive, flattening PDFs so no hidden text remains underneath black boxes. Built with a **GDPR-ready**, privacy-by-design approach.
+- 🔒 **Local-First Document Redaction** — Removes sensitive personal data (IDs, SSN/CPR/tax codes, IBANs, card numbers, phone numbers, emails, and custom terms) *before* files enter your archive, flattening PDFs so no hidden text remains underneath black boxes. Built with a **privacy-by-design** approach aligned with GDPR data-minimization principles.
 - 🔍 **Cross-Checking Against Real Transactions** — Compares every contract, loan, or subscription against your actual bank statements to catch **silent price increases**, **double charges**, **missed due dates**, or **unexpected fees and interest**.
 - 🔁 **Recurring Expense Tracking** — Maintains a single master list of fixed and periodic costs (monthly, quarterly, yearly) clearly tagged as `[AUTO]`, `[MANUAL]`, or `[TO CHECK]`.
 - 🏦 **Bank & Debt Reality Check** — Reviews loan interest rates, repayment plans, and cash buffers so you can spot expensive debt first instead of guessing.
@@ -141,7 +141,7 @@ FinanceMX/
 │   ├── PRIVACY_AND_REDACTION.md     # Smartphone, PC, and offline script redaction guide
 │   └── OPTIONAL_MODULES.md          # Optional APIs, cloud backups, watchers, and charts
 ├── templates/
-│   ├── INDICE.example.md            # Empty starter index for your archive
+│   ├── INDEX.example.md             # Empty starter index for your archive
 │   ├── recurring-expenses.example.md# Clean example recurring expenses table
 │   ├── sensitive_terms.example.txt  # Template for custom words/names to redact
 │   └── personal_state.example.md    # Active deadlines and priorities note
