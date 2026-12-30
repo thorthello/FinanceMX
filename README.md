@@ -16,7 +16,7 @@
 
 ## Why FinanceMX?
 
-Keeping track of your money today is harder than it should be. Your financial life is scattered across employers, banks, tax offices, brokers, utility providers, messaging apps, and subscriptions.
+Keeping track of your money today is harder than it should be. Your financial life is scattered across employers, banks, tax offices, brokers, utility providers, messaging apps, and subscriptions — and even when you reach out for help, frontline support and advisory staff often give inconsistent, incomplete, or outdated information due to fragmented internal systems and human error.
 
 **FinanceMX** brings everything together into **one single, monolithic system** inside your personal AI agent (such as **Muse** or **OpenBot**), so you can actually understand, verify, and improve your finances as a whole — not just one isolated bill at a time.
 
