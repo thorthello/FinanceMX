@@ -42,7 +42,7 @@ Every function below is designed to stay clear, verifiable, and grounded in your
 - 🔍 **Cross-Checking Against Real Transactions** — Compares every contract, loan, or subscription against your actual bank statements to catch **silent price increases**, **double charges**, **missed due dates**, or **unexpected fees and interest**.
 - 🔁 **Recurring Expense Tracking** — Maintains a single master list of fixed and periodic costs (monthly, quarterly, yearly) clearly tagged as `[AUTO]`, `[MANUAL]`, or `[TO CHECK]`.
 - 🏦 **Bank & Debt Reality Check** — Reviews loan interest rates, repayment plans, and cash buffers so you can spot expensive debt first instead of guessing.
-- 📈 **Investment & ETF Monitoring** — Tracks portfolio holdings, fees, and simple performance charts (PNG images rather than messy text blocks) without encouraging risky day-trading.
+- 📈 **Long-Term Savings & ETF Monitoring** — Tracks savings plans, regular automated contributions (DCA/PAC), portfolio holdings, fees, rebalancing, cost reduction, and simple performance charts (PNG images rather than messy text blocks). Strictly **not** for trading, day trading, or speculative trading.
 - ⚖️ **Fact vs. Estimate Separation & Live Rule Lookup** — Always distinguishes *verified facts* (from real statements/documents) from *estimates* and *missing data*, and pulls **up-to-date official rules, rates, and newly introduced systems** at every analysis so you know what is confirmed and what still needs checking.
 - 🛡️ **Human-in-the-Loop Safety** — Your agent prepares summaries, checklists, and drafts — it **never** moves money, places trades, signs contracts, or deletes important originals without your explicit confirmation.
 
