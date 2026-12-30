@@ -1,0 +1,31 @@
+# Secrets, keys, and local credentials (NEVER commit these!)
+.secrets/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*token*.json
+*session*.json
+rclone.conf
+
+# Personal documents, bank statements, and exports
+documents/
+documents_inbox/
+documents_clean/
+documenti/
+documenti_inbox/
+documenti_puliti/
+*.pdf
+*.csv
+*.xlsx
+*.xls
+
+# Local state and runtime logs
+scratch/
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

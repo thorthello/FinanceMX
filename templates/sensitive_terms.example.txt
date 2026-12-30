@@ -1,0 +1,10 @@
+# Custom sensitive terms for local offline redaction (one per line).
+# Copy this file to: .secrets/sensitive_terms.txt
+# NEVER commit your real .secrets/sensitive_terms.txt file!
+#
+# Examples (replace with your own private entries):
+# John Doe
+# Jane Doe
+# 123 Main Street
+# My Employer Name
+# AccountAlias1234
