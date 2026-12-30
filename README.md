@@ -93,7 +93,14 @@ Before feeding bank letters, payslips, tax forms, or contracts into any AI workf
 See **[docs/PRIVACY_AND_REDACTION.md](docs/PRIVACY_AND_REDACTION.md)** before archiving your first real document.
 
 ### Step 5 — Add Your First Data & Get Your First Overview
-Drop in one **redacted** bank statement (CSV or PDF) and 1–3 recurring bills or contracts. Ask your agent to:
+This is where you put your agent to work. You can start small — just one **redacted** bank statement (CSV or PDF) and 1–3 recurring bills or contracts — and expand over time. The broader and more complete your documentation is, the better your agent can perform a true **360-degree review** to spot inconsistencies, hidden costs, and concrete improvements across your entire financial life.
+
+Useful documents to include (all **redacted** first):
+- **Income & banking:** payslips, monthly bank statements (CSV/PDF or read-only direct API), savings plans, and loan agreements
+- **Home & utilities:** rent/mortgage contracts, heating, electricity, water, internet, and phone bills
+- **Recurring & everyday life:** subscriptions, payment slips, vehicle/car contracts, insurance policies, and daily spending exports
+
+Ask your agent to:
 - Archive them using **[docs/DOCUMENT_ARCHIVE_GUIDE.md](docs/DOCUMENT_ARCHIVE_GUIDE.md)**
 - Update your recurring expenses table
 - Give you your first **[4-Block Percentage Budget](docs/FOUR_BLOCK_BUDGET.md)** snapshot
