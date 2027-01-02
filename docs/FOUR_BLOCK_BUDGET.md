@@ -36,3 +36,17 @@ If your overall balance is **positive**, don't start with harsh, miserable cuts 
 | Savings & Investments | 400 | **16.0%** |
 | Remaining Buffer / Goals | 275 | **11.0%** |
 | **Total Income** | **2,500** | **100.0%** |
+
+## Monthly Cycle, One-Offs & Dual Indicators
+
+Once you move beyond an annual snapshot to a **monthly dashboard**, three small rules prevent misleading percentages:
+
+1. **Follow the paycheck cycle, not the 1st of the calendar month.**  
+   If your salary arrives on the last business day of the previous month, anchor your monthly view from **payday to the day before the next payday**. Otherwise, early-month bills (rent, utilities) make your percentages look falsely negative before income lands.
+2. **Keep one-off expenses & debt payoffs separate — yet visible.**  
+   Extraordinary items (such as paying off a high-interest loan early) should **not** inflate your recurring *Essentials* baseline, but they **should** still appear as their own slice inside the monthly chart so the real cash impact stays obvious.
+3. **Show two complementary safety indicators (in `%`, zero raw balances needed):**
+   - **Salary-only delta:** compares spending + investments + upcoming fixed bills against *that single paycheck alone*. It may turn **red/negative** as a healthy caution signal when a one-off expense or large investment draws from savings — **it does not mean your bank account is overdrawn**.
+   - **Real account coverage (post-fixed bills):** shows what percentage of your *actual account balance* remains free after subtracting upcoming fixed bills for the rest of the cycle.
+
+Pair the monthly view on top with a compact **Year-to-Date (YTD) summary table** below so you keep both short-term control and long-term perspective.
