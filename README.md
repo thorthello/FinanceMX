@@ -56,7 +56,7 @@ You do **not** need any of these to get value from FinanceMX. Turn them on only 
 | --- | --- | --- |
 | 🏦 **Bank API (Read-Only)** | Pulls recent balances and transactions automatically (e.g., via Open Banking / PSD2 providers like Enable Banking) | Optional — CSV export works great too |
 | 📈 **Broker / Investment API (Read-Only)** | Checks live holdings, valuations, and dividend/fee history (e.g., Saxo OpenAPI or similar read-only feeds) | Optional — monthly statements work too |
-| ☁️ **Encrypted Scoped Cloud Backup (AES-256)** | Packs your redacted archive and local finance files into a single **AES-256 encrypted `.7z` archive** (encrypting both contents and filenames) inside a scoped cloud folder via `rclone` — keeping no sensitive personal data in plaintext online | Optional — local backup is fine |
+| ☁️ **Encrypted Scoped Cloud Backup (AES-256)** | Packs your redacted archive and local finance files into a single **AES-256 encrypted `.7z` archive** (encrypting both contents and filenames) inside a scoped cloud folder via `rclone` — keeping no sensitive personal data in plaintext online, while remaining **easy to open on any device or OS with no technical expertise** | Optional — local backup is fine |
 | 📥 **Automated Inbox / Messaging Watcher** | Watches a local folder (or read-only chat attachment folder) and runs local redaction automatically in the background | Optional — manual drop-in works fine |
 | 📅 **Calendar Reminders** | Adds upcoming tax, contract, or bill due dates to your calendar | Optional |
 | 📑 **Spreadsheet Sync** | Mirrors your recurring expenses or transaction summaries into Google Sheets / Excel | Optional |
